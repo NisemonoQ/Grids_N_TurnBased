@@ -7,7 +7,7 @@
 #include "Grid_Base.generated.h"
 
 UCLASS()
-class AGrid_Base : public AActor
+class GRIDBASE_PROJECT_API AGrid_Base : public AActor
 {
 	GENERATED_BODY()
 	
@@ -42,11 +42,4 @@ protected:
 	UPROPERTY(VisibleAnywhere, Category = "Grid")
 	TObjectPtr<UCameraComponent> Camera;
 };
-
-
-
-
-};
-
-
 
