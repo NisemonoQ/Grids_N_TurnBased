@@ -2,7 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
-#include "Grid_Base.generated.h"
+#include "Grid.generated.h"
 
 class UCameraComponent;
 

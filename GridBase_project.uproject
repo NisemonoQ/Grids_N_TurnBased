@@ -17,6 +17,7 @@
 		}
 	],
 	"AdditionalPluginDirectories": [
-		"../../../../../Downloads/Cours02_GridsBase (1)/GridsBase"
+		"../../../../../Downloads/Cours02_GridsBase (1)/GridsBase",
+		"Plugin/GridsBase"
 	]
 }

@@ -7,7 +7,7 @@
 class UStaticMeshComponent;
 
 UCLASS()
-class GRIDSBASE_API AOccupiableCell_Base : public AActor
+class GRIDBASE_PROJECT_API AOccupiableCell_Base : public AActor
 {
 	GENERATED_BODY()
 
@@ -25,3 +25,7 @@ protected:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Grid")
 	TObjectPtr<UStaticMeshComponent> Mesh;
 };
+
+
+
+

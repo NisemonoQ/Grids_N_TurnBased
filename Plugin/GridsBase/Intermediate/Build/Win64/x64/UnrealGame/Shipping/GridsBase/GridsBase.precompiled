@@ -1,0 +1,11 @@
+{
+	"OutputFiles": [
+		"Module.GridsBase.cpp.obj",
+		"GridEntity_Base.cpp.obj",
+		"GridsBaseModule.cpp.obj",
+		"GridSubsystem_Base.cpp.obj",
+		"Grid_Base.cpp.obj",
+		"OccupiableCell_Base.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35217"
+}

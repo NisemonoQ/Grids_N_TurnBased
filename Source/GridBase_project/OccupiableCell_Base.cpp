@@ -1,7 +1,7 @@
 #include "OccupiableCell_Base.h"
 #include "Components/StaticMeshComponent.h"
 #include "Engine/StaticMesh.h"
-#include "Grid_Base.h"
+#include "Grid.h"
 #include "UObject/ConstructorHelpers.h"
 
 AOccupiableCell_Base::AOccupiableCell_Base()

@@ -6,10 +6,10 @@
 class AGridEntity_Base;
 
 USTRUCT()
-struct GRIDSBASE_API FGridCell_Base
+struct GRIDBASE_PROJECT_API FGridCell_Base
 {
 	GENERATED_BODY()
 	
 	UPROPERTY()
-	TObjectPtr<AGridEntity_Base> Occupant = nullptr;
+	TObjectPtr<AGridEntity> Occupant = nullptr;
 };
