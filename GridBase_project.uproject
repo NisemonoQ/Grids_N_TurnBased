@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "{31D6775E-4E9D-A4A0-1C2F-6CBFA764C503}",
 	"Category": "",
 	"Description": "",
 	"Plugins": [
@@ -10,6 +10,13 @@
 			"TargetAllowList": [
 				"Editor"
 			]
+		},
+		{
+			"Name": "GridsBase",
+			"Enabled": true
 		}
+	],
+	"AdditionalPluginDirectories": [
+		"../../../../../Downloads/Cours02_GridsBase (1)/GridsBase"
 	]
 }
