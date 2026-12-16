@@ -2039,3 +2039,217 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.16-10.21.05:151][443]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface 0 in Render thread.
 [2026.12.16-10.21.05:151][443]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' subface index 0 successfully added to font face map in Render thread.
 [2026.12.16-10.22.51:292][478]LogDerivedDataCache: C:/Users/yannb/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:28.118 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 14930 files in 15620 folders with total size 292 MiB.
+[2026.12.16-10.25.50:163][534]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2026.12.16-10.25.50:168][534]LogStreaming: Display: FlushAsyncLoading(508): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.16-10.25.50:170][534]LogLinker: Warning: [AssetLog] C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Plugins\Content\Blueprints\BP_OccupiableCell.uasset: VerifyImport: Failed to find script package for import object 'Package /Script/Grids_Perso'
+[2026.12.16-10.25.50:264][534]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_Base
+[2026.12.16-10.25.50:275][534]LogAssetEditorSubsystem: Opening Asset editor for World /GridsBase/Lvl_Base.Lvl_Base
+[2026.12.16-10.25.50:277][534]Cmd: MAP LOAD FILE="../../../../../Users/yannb/OneDrive/Bureau/Grids_TurnBased/Grids_N_TurnBased/GridBase_project/Grid/Plugins/Content/Lvl_Base.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.16-10.25.50:305][534]LogWorld: UWorld::CleanupWorld for Untitled_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-10.25.50:305][534]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-10.25.50:306][534]LogWorldPartition: UWorldPartition::Uninitialize : World = /Temp/Untitled_1.Untitled_1
+[2026.12.16-10.25.50:350][534]LogAudio: Display: Audio Device unregistered from world 'Untitled_1'.
+[2026.12.16-10.25.50:369][534]LogUObjectHash: Compacting FUObjectHashTables data took   0.62ms
+[2026.12.16-10.25.50:382][534]LogWorld: UWorld::CleanupWorld for Lvl_Base, bSessionEnded=true, bCleanupResources=true
+[2026.12.16-10.25.50:382][534]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.16-10.25.50:408][534]LogUObjectHash: Compacting FUObjectHashTables data took   0.60ms
+[2026.12.16-10.25.50:435][534]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.12.16-10.25.50:438][534]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lvl_Base'.
+[2026.12.16-10.25.50:438][534]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_Base
+[2026.12.16-10.25.50:464][534]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.16-10.25.50:494][534]LogUObjectHash: Compacting FUObjectHashTables data took   0.56ms
+[2026.12.16-10.25.50:504][534]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.16-10.25.50:504][534]MapCheck: Vérification de la carte terminée : 0 Erreur(s), 0 Avertissement(s), a pris 0,063ms pour s'exécuter.
+[2026.12.16-10.26.04:210][324]LogModuleManager: InternalLoadLibrary: 'ExternalImagePicker' ('C:/Program Files (x86)/UE_5.8/Engine/Binaries/Win64/UnrealEditor-ExternalImagePicker.dll')
+[2026.12.16-10.26.04:247][324]LogModuleManager: InternalLoadLibrary: 'LauncherServices' ('C:/Program Files (x86)/UE_5.8/Engine/Binaries/Win64/UnrealEditor-LauncherServices.dll')
+[2026.12.16-10.26.05:238][324]LogSlate: External Image Picker: DecompressImage failed
+[2026.12.16-10.26.06:000][330]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 337.672058
+[2026.12.16-10.26.06:205][339]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-10.26.06:205][339]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 337.833466, Update Interval: 340.571930
+[2026.12.16-10.31.49:838][458]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 681.510071
+[2026.12.16-10.31.50:838][461]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-10.31.50:838][461]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 682.176208, Update Interval: 329.607239
+[2026.12.16-10.33.29:737][983]LogSlate: Window 'Paramètres du projet' being destroyed
+[2026.12.16-10.33.29:745][983]LogSlate: Window 'Paramètres du projet' being destroyed
+[2026.12.16-10.33.29:745][983]LogDirectoryWatcher: A directory notification for 'C:/Users/yannb/OneDrive/Bureau/Grids_TurnBased/Grids_N_TurnBased/GridBase_project/Grid/Plugins' was aborted.
+[2026.12.16-10.33.35:212][276]LogSlate: External Image Picker: DecompressImage failed
+[2026.12.16-10.33.47:665][913]LogSlate: Window 'Paramètres du projet' being destroyed
+[2026.12.16-10.33.47:676][913]LogSlate: Window 'Paramètres du projet' being destroyed
+[2026.12.16-10.34.04:730][857]LogSlate: Window 'Préférences de l'éditeur' being destroyed
+[2026.12.16-10.34.04:738][857]LogSlate: Window 'Préférences de l'éditeur' being destroyed
+[2026.12.16-10.34.10:901][176]LogSlate: External Image Picker: DecompressImage failed
+[2026.12.16-10.35.08:519][  0]LogSlate: Window 'Paramètres du projet' being destroyed
+[2026.12.16-10.35.08:531][  0]LogSlate: Window 'Paramètres du projet' being destroyed
+[2026.12.16-10.37.24:588][481]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1016.259094
+[2026.12.16-10.37.25:590][484]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-10.37.25:590][484]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1016.925537, Update Interval: 348.171021
+[2026.12.16-10.43.24:925][562]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1376.595581
+[2026.12.16-10.43.25:926][565]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-10.43.25:926][565]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1377.261841, Update Interval: 319.120453
+[2026.12.16-10.49.15:070][759]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1726.740112
+[2026.12.16-10.49.16:070][762]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-10.49.16:070][762]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1727.406250, Update Interval: 350.635712
+[2026.12.16-10.55.50:079][945]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2121.749268
+[2026.12.16-10.55.51:079][947]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-10.55.51:079][947]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2122.415771, Update Interval: 313.343292
+[2026.12.16-11.01.48:089][ 18]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2479.758301
+[2026.12.16-11.01.49:421][ 22]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.01.49:422][ 23]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2480.758301, Update Interval: 351.269257
+[2026.12.16-11.08.27:216][877]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2878.884277
+[2026.12.16-11.08.28:215][880]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.08.28:215][880]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2879.550049, Update Interval: 350.743744
+[2026.12.16-11.14.53:679][480]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3265.341797
+[2026.12.16-11.14.54:679][483]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.14.54:679][483]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3266.009521, Update Interval: 354.876556
+[2026.12.16-11.21.43:498][286]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3675.155518
+[2026.12.16-11.21.44:498][289]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.21.44:498][289]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3675.822510, Update Interval: 341.731018
+[2026.12.16-11.22.51:526][491]LogDerivedDataCache: C:/Users/yannb/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:28.347 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 14930 files in 15620 folders with total size 292 MiB.
+[2026.12.16-11.27.56:845][406]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4048.503174
+[2026.12.16-11.27.57:846][409]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.27.57:846][409]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4049.170654, Update Interval: 339.645386
+[2026.12.16-11.34.14:854][540]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4426.505371
+[2026.12.16-11.34.15:853][543]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.34.15:853][543]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4427.171875, Update Interval: 310.591156
+[2026.12.16-11.40.04:524][589]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4776.173828
+[2026.12.16-11.40.05:525][592]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.40.05:525][592]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4776.840820, Update Interval: 349.612122
+[2026.12.16-11.46.52:547][813]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5184.187012
+[2026.12.16-11.46.53:547][816]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.46.53:547][816]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5184.854004, Update Interval: 342.708832
+[2026.12.16-11.53.31:512][ 52]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5583.143555
+[2026.12.16-11.53.32:512][ 55]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.53.32:512][ 56]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5583.810059, Update Interval: 334.595184
+[2026.12.16-11.59.53:625][197]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5965.257812
+[2026.12.16-11.59.54:624][200]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-11.59.54:625][201]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5965.924805, Update Interval: 358.919647
+[2026.12.16-12.06.36:013][405]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6367.647461
+[2026.12.16-12.06.37:012][407]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.06.37:012][407]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6368.313965, Update Interval: 354.457214
+[2026.12.16-12.13.03:348][566]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6754.991699
+[2026.12.16-12.13.04:348][569]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.13.04:348][569]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6755.658203, Update Interval: 348.901642
+[2026.12.16-12.19.37:681][749]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7149.327148
+[2026.12.16-12.19.38:681][752]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.19.38:682][752]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7149.994141, Update Interval: 354.581757
+[2026.12.16-12.21.12:117][483]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.16-12.21.12:120][483]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.16-12.21.12:120][483]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftInputAction has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.16-12.21.12:120][483]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.16-12.21.12:120][483]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.12.16-12.21.12:280][483]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' with subface index 0 in Game thread.
+[2026.12.16-12.21.12:280][483]LogSlate: Display: Took 0.009539 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K) on Game thread.
+[2026.12.16-12.21.12:281][483]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' subface 0 in Game thread.
+[2026.12.16-12.21.12:281][483]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.16-12.21.31:921][628]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' with subface index 0 in Game thread.
+[2026.12.16-12.21.31:922][628]LogSlate: Display: Took 0.016179 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K) on Game thread.
+[2026.12.16-12.21.31:922][628]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' subface 0 in Game thread.
+[2026.12.16-12.21.31:922][628]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.16-12.22.16:269][143]Running C:/Program Files (x86)/UE_5.8/Engine/Build/BatchFiles/Build.bat  -projectfiles -project="C:/Users/yannb/OneDrive/Bureau/Grids_TurnBased/Grids_N_TurnBased/GridBase_project/Grid/Grid.uproject" -game -rocket -progress
+[2026.12.16-12.22.16:401][143]Using bundled DotNet SDK version: 10.0 win-x64
+[2026.12.16-12.22.16:401][143]Running UnrealBuildTool: dotnet "..\..\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" -projectfiles -project="C:/Users/yannb/OneDrive/Bureau/Grids_TurnBased/Grids_N_TurnBased/GridBase_project/Grid/Grid.uproject" -game -rocket -progress
+[2026.12.16-12.22.17:710][143]Log file: C:\Users\yannb\AppData\Local\UnrealBuildTool\Log_GPF.txt
+[2026.12.16-12.22.17:811][143]
+[2026.12.16-12.22.17:811][143]Generating VisualStudio project files:
+[2026.12.16-12.22.17:811][143]Discovering modules, targets and source code for project...
+[2026.12.16-12.22.20:828][143]Writing 'C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Automation_Grid.sln'...
+[2026.12.16-12.22.20:828][143]Writing 'C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Automation_Grid.slnx'...
+[2026.12.16-12.22.20:828][143]Writing automation project files took 0.20s
+[2026.12.16-12.22.20:828][143]Adding projects for all targets...
+[2026.12.16-12.22.22:137][143]Adding projects for all targets took 1.28s
+[2026.12.16-12.22.22:137][143]Adding projects for all game projects took 0.00s
+[2026.12.16-12.22.22:238][143]Adding projects for all modules took 0.08s
+[2026.12.16-12.22.22:842][143]Compiling Rules Assemblies
+[2026.12.16-12.22.22:944][143]Compiling Rules Assemblies 100%
+[2026.12.16-12.22.22:944][143]Creating Build Targets
+[2026.12.16-12.22.23:749][143]Creating Build Targets 100%
+[2026.12.16-12.22.23:749][143]Binding IntelliSense data...
+[2026.12.16-12.22.23:751][143]Creating Build Targets took 0.86s
+[2026.12.16-12.22.31:299][143]Binding IntelliSense data... 100%
+[2026.12.16-12.22.31:299][143]Binding IntelliSense data took 7.55s
+[2026.12.16-12.22.31:299][143]Writing project files...
+[2026.12.16-12.22.34:362][143]Writing 'C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Grid.sln'...
+[2026.12.16-12.22.34:362][143]Writing 'C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Grid.slnx'...
+[2026.12.16-12.22.34:362][143]Writing project files... 100%
+[2026.12.16-12.22.34:362][143]Writing solution file took 0.07s
+[2026.12.16-12.22.34:362][143]Writing project files took 3.02s
+[2026.12.16-12.22.34:362][143]Compiling Rules Assemblies
+[2026.12.16-12.22.34:362][143]
+[2026.12.16-12.22.34:362][143]Generating QueryTargets data for editor...
+[2026.12.16-12.22.34:362][143]Compiling Rules Assemblies 100%
+[2026.12.16-12.22.34:362][143]Writing Query Target Info
+[2026.12.16-12.22.34:362][143]Writing Query Target Info 100%
+[2026.12.16-12.22.34:362][143]Generating QueryTargets data for editor took 0.02s
+[2026.12.16-12.22.34:362][143]
+[2026.12.16-12.22.34:362][143]Result: Succeeded
+[2026.12.16-12.22.34:362][143]Total execution time: 17.41 seconds
+[2026.12.16-12.22.34:362][143]Trace written to file C:\Users\yannb\AppData\Local\UnrealBuildTool\Trace.uba with size 133.1kb
+[2026.12.16-12.22.34:710][143]LogLiveCoding: Display: Starting Live Coding compile.
+[2026.12.16-12.22.34:710][143]LogSlate: Window 'Ajouter une classe C++' being destroyed
+[2026.12.16-12.22.51:610][275]LogDerivedDataCache: C:/Users/yannb/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:28.429 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 14930 files in 15620 folders with total size 292 MiB.
+[2026.12.16-12.24.28:011][563]LogLiveCoding: Display: UbaCli v5.8.1-Uba_v1.0.0-56050371 (Rootdir: "C:\ProgramData\Epic\UbaCli", StoreCapacity: 0Gb)
+
+---- Starting trace: Debug22d9d405-603e-4a85-ad70-ba5ba4fdb1f0 ----
+Running C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\Hostx64\x64\link.exe @C:\Users\yannb\AppData\Local\Temp\C4.tmp
+   CrÚation de la bibliothÞque C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Binaries\Win64\UnrealEditor-Grid.patch_0.lib et de l'objet C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Binaries\Win64\UnrealEditor-Grid.patch_0.exp
+Detoured run took 1.3s
+[2026.12.16-12.24.28:749][563]LogClass: Could not find existing package /Script/Grid for reload of class GridPlayerController, assuming a new package.
+[2026.12.16-12.24.29:897][563]LogUObjectHash: Compacting FUObjectHashTables data took   1.60ms
+[2026.12.16-12.24.29:978][563]LogInit: Running DelayedAutoRegister Phase LiveCodingReload
+[2026.12.16-12.24.29:981][563]Display: Reload/Re-instancing Complete: 1 package new, 1 class new
+[2026.12.16-12.24.29:981][563]LogLiveCoding: Warning: Live coding succeeded, data type changes may cause packaging to fail if assets reference the new or updated data types
+[2026.12.16-12.26.30:983][302]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7562.608887
+[2026.12.16-12.26.31:982][305]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.26.31:982][305]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7563.273926, Update Interval: 345.464661
+[2026.12.16-12.28.58:657][746]LogLiveCoding: Display: Starting Live Coding compile.
+[2026.12.16-12.29.00:992][752]Display: Reload/Re-instancing Complete: No object changes detected
+[2026.12.16-12.29.00:993][752]LogLiveCoding: Error: Live coding failed, please see Live console for more information
+[2026.12.16-12.29.35:008][855]LogLiveCoding: Display: Starting Live Coding compile.
+[2026.12.16-12.29.36:998][860]Display: Reload/Re-instancing Complete: No object changes detected
+[2026.12.16-12.29.36:998][860]LogLiveCoding: Error: Live coding failed, please see Live console for more information
+[2026.12.16-12.33.03:864][211]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7955.470215
+[2026.12.16-12.33.04:865][214]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.33.04:865][214]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7956.136719, Update Interval: 309.432037
+[2026.12.16-12.33.40:546][322]LogLiveCoding: Display: Starting Live Coding compile.
+[2026.12.16-12.33.42:541][327]Display: Reload/Re-instancing Complete: No object changes detected
+[2026.12.16-12.33.42:541][327]LogLiveCoding: Error: Live coding failed, please see Live console for more information
+[2026.12.16-12.39.04:211][292]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8315.823242
+[2026.12.16-12.39.05:544][296]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.39.05:544][296]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8316.823242, Update Interval: 351.602539
+[2026.12.16-12.45.31:881][455]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8703.492188
+[2026.12.16-12.45.32:879][458]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.45.32:879][458]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8704.162109, Update Interval: 301.085846
+[2026.12.16-12.51.19:885][499]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 9051.498047
+[2026.12.16-12.51.20:884][502]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.51.20:884][502]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 9052.165039, Update Interval: 342.199768
+[2026.12.16-12.57.35:558][626]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 9427.169922
+[2026.12.16-12.57.36:558][629]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-12.57.36:558][629]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 9427.836914, Update Interval: 309.578552
+[2026.12.16-13.03.35:595][706]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 9787.215820
+[2026.12.16-13.03.36:604][709]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-13.03.36:607][710]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 9787.882812, Update Interval: 312.259277
+[2026.12.16-13.07.44:857][679]LogLiveCoding: Display: Starting Live Coding compile.
+[2026.12.16-13.07.47:517][686]Display: Reload/Re-instancing Complete: No object changes detected
+[2026.12.16-13.07.47:518][686]LogLiveCoding: Error: Live coding failed, please see Live console for more information
+[2026.12.16-13.08.11:183][758]LogLiveCoding: Display: Starting Live Coding compile.
+[2026.12.16-13.09.20:863][236]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.20:864][236]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.20:864][236]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.20:864][236]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.20:864][236]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.20:864][236]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.20:865][236]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.20:866][237]LogDerivedDataCache: Display: ZenLocal: Error response received from PutCacheRecords RPC: from POST http://[::1]:8558/z$/$rpc -> Insufficient Storage (507). "Payload (application/octet-stream): 0 bytes"
+[2026.12.16-13.09.30:799][282]LogLiveCoding: Display: UbaCli v5.8.1-Uba_v1.0.0-56050371 (Rootdir: "C:\ProgramData\Epic\UbaCli", StoreCapacity: 0Gb)
+
+---- Starting trace: Debug98227d9a-d1ce-47ac-8ae3-06aa5dff3961 ----
+Running C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\bin\Hostx64\x64\link.exe @C:\Users\yannb\AppData\Local\Temp\3DF6.tmp
+   CrÚation de la bibliothÞque C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Binaries\Win64\UnrealEditor-Grid.patch_1.lib et de l'objet C:\Users\yannb\OneDrive\Bureau\Grids_TurnBased\Grids_N_TurnBased\GridBase_project\Grid\Binaries\Win64\UnrealEditor-Grid.patch_1.exp
+Detoured run took 1.4s
+[2026.12.16-13.09.31:444][282]LogUObjectHash: Compacting FUObjectHashTables data took   1.37ms
+[2026.12.16-13.09.31:477][282]LogInit: Running DelayedAutoRegister Phase LiveCodingReload
+[2026.12.16-13.09.31:544][283]Display: Reload/Re-instancing Complete: No object changes detected
+[2026.12.16-13.09.31:544][283]LogLiveCoding: Display: Live coding succeeded
+[2026.12.16-13.09.46:488][328]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10158.099609
+[2026.12.16-13.09.47:824][332]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.16-13.09.47:824][332]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10159.098633, Update Interval: 301.983093

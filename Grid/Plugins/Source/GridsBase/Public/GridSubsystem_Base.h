@@ -1,9 +1,9 @@
-#pragma once
-
 #include "CoreMinimal.h"
 #include "Subsystems/WorldSubsystem.h"
 #include "GridTypes_Base.h"
 #include "GridSubsystem_Base.generated.h"
+
+class AGrid_Base;
 
 UCLASS()
 class GRIDSBASE_API UGridSubsystem_Base : public UWorldSubsystem
@@ -13,15 +13,17 @@ class GRIDSBASE_API UGridSubsystem_Base : public UWorldSubsystem
 public:
 	virtual void OnWorldBeginPlay(UWorld& InWorld) override;
 
-	UPROPERTY(EditAnywhere, BlueprintCallable, Category = "Grid")
-	void InitializeGrid(const FGridInitializationData_Base& Data);	
-
-	UPROPERTY(EditAnywhere, BlueprintCallable, Category = "Grid")
-	void SetCellsOccupency(Uworld* InWorld);
-
-	UPROPERTY(EditAnywhere, BlueprintCallable, Category = "Grid")
-	void DebugGrid();
-
 protected:
 	virtual bool DoesSupportWorldType(const EWorldType::Type WorldType) const override;
+
+private:
+	UPROPERTY()
+	TMap<FIntPoint, FGridCell_Base> Cells;
+
+	UPROPERTY()
+	TObjectPtr<AGrid_Base> Grid;
+	
+	void InitializeGrid(UWorld& InWorld);
+	void SetCellsOccupancy(UWorld& InWorld);
+	void DebugGrid(UWorld& InWorld) const;
 };
