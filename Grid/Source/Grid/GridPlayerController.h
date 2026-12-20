@@ -1,17 +1,18 @@
-﻿// Fill out your copyright notice in the Description page of Project Settings.
-
-#pragma once
+﻿#pragma once
 
 #include "CoreMinimal.h"
 #include "InputActionValue.h"
 #include "GameFramework/PlayerController.h"
 #include "GridPlayerController.generated.h"
+#include "Grid_Base.h"
 #include "GridEntity_Base.h"
 
 class UInputMappingContext;
 class UInputAction;
 struct FInputActionValue;
 
+class AGridEntity_Base;
+class AGrid_Base;
 
 UCLASS()
 class GRID_API AGridPlayerController : public APlayerController
@@ -22,23 +23,17 @@ protected:
 	virtual void BeginPlay() override;
 	virtual void SetupInputComponent() override;
 	void OnMove(const FInputActionValue& Value);
+	void FindFirstEntity(); 
 	
 	UPROPERTY(EditDefaultsOnly)
 	TObjectPtr<UInputMappingContext> MappingContext;
 
 	UPROPERTY(EditDefaultsOnly)
 	TObjectPtr<UInputAction> MoveAction;
-};
+	
+	UPROPERTY()
+	TObjectPtr<AGridEntity_Base> ControlledEntity;
 
-
-void FindFirstEntity();
-
-void OnActorSpawned(AActor* SpawnedActor);
-
-public:
-
-AGridEntity_Base* GetControlledEntity() const
-{
-	return ControlledEntity;
-}
+	UPROPERTY()
+	TObjectPtr<AGrid_Base> Grid;
 };
