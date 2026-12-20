@@ -2,9 +2,10 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
-#include "OccupiableCell_Base.generated.h"
+#include "OccupiableCell_Base.h"
 
 class UStaticMeshComponent;
+
 
 UCLASS()
 class GRIDSBASE_API AOccupiableCell_Base : public AActor

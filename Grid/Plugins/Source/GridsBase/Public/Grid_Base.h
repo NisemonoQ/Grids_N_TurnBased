@@ -2,7 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
-#include "Grid_Base.generated.h"
+#include "Grid_Base.h"
 
 class UCameraComponent;
 
@@ -14,7 +14,7 @@ class GRIDSBASE_API AGrid_Base : public AActor
 public:
 	AGrid_Base();
 
-	virtual void OnConstruction(const FTransform& Transform) override;
+	virtual void OnConstruction(const FVector& Transform) override;
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Grid", meta = (ClampMin = "1"))
 	float CellSize = 100.f;
@@ -22,12 +22,11 @@ public:
 	//Used to frame the camera :
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Grid", meta = (ClampMin = "1"))
 	FIntPoint Dimensions = FIntPoint(10, 10);
-
 	
 	FVector CellToWorld(FIntPoint Cell) const;
 	FIntPoint WorldToCell(const FVector& WorldLocation) const;
 
-	//Statric functio nto get the first grid of the world (or nullptr if empty) :
+	//Static function to get the first grid of the world (or nullptr if empty) :
 	static AGrid_Base* FindInWorld(UWorld* World);
 
 #if WITH_EDITOR

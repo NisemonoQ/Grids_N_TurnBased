@@ -4926,18 +4926,6 @@
 		{
 			"Path": "$(ProjectDir)/Binaries/Win64/UnrealEditor.modules",
 			"Type": "RequiredResource"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/GridBase/Binaries/Win64/UnrealEditor-GridBase.dll",
-			"Type": "DynamicLibrary"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/GridBase/Binaries/Win64/UnrealEditor-GridBase.pdb",
-			"Type": "SymbolFile"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/GridBase/Binaries/Win64/UnrealEditor.modules",
-			"Type": "RequiredResource"
 		}
 	],
 	"RuntimeDependencies": [
@@ -29808,14 +29796,6 @@
 		{
 			"Path": "$(ProjectDir)/Grid.uproject",
 			"Type": "UFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/GridBase/Binaries/ThirdParty/GridBaseLibrary/Win64/ExampleLibrary.dll",
-			"Type": "NonUFS"
-		},
-		{
-			"Path": "$(ProjectDir)/Plugins/GridBase/GridBase.uplugin",
-			"Type": "UFS"
 		}
 	],
 	"BuildPlugins": [
@@ -29933,7 +29913,6 @@
 		"GlobalConfigurationData",
 		"GoogleCloudMessaging",
 		"GooglePAD",
-		"GridBase",
 		"HairStrands",
 		"HttpInsights",
 		"IKRig",

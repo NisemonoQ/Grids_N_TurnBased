@@ -2,9 +2,10 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
-#include "GridEntity_Base.generated.h"
+#include "GridEntity_Base.h"
 
 class UStaticMeshComponent;
+
 
 UCLASS()
 class GRIDSBASE_API AGridEntity_Base : public AActor
